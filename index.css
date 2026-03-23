@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    background-color: white;
+     /* background-image: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.4)) url(/smiling-handsome-guy-with-glasses-posing-with-his-phone.jpg) */
+
+}
+
+main{
+  
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   width: 100%;
+
+}
+
+
+nav  {
+    background-color: #ffcc00;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+
+}
+
+.navlinks ul {
+    display: flex;
+    width: 30rem;
+    justify-content: space-between;
+}
+
+
+ul {
+    display: flex;
+    width: 25rem;
+    justify-content: space-between;
+    
+}
+
+
+
+ul a li {
+    
+    font-family: Arial, Helvetica, sans-serif;   
+    font-size: 17px;
+    font-weight: bold;
+    color: black;
+}
+.hero{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.518),rgba(0, 0, 0, 0.297)) ,url(/smiling-handsome-guy-with-glasses-posing-with-his-phone.jpg ) ;
+    background-position: center;
+    background-size: cover;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 92vh;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.6;
+    
+    
+}
+.welcome h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color: #000;
+    font-weight: 700;
+}
+
+.welcome2 p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    color: #000;
+    
+}
+
+.BTN {
+    background-color: #000;
+    color: #ffcc00;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    border-radius: 10px;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.articles{
+    background-color: #f0efef;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+    height: 35vh;
+
+}   
+.card-container{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    gap:10px;
+    margin-top: 10px;
+    
+}
+
+.card {
+    background-color: white;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.header h3{
+    font-size: 25px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    margin-bottom: 10px;
+
+}
+
+.card p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    text-align: center;
+}
+
+footer{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    font-style: italic;
+    background-color: black;
+    width: 100%;
+    justify-content: center;
+    color: yellow;
+}
